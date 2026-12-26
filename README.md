@@ -1,4 +1,5 @@
-# Eagle (Forge 1.8.9, client-side)
+# Eagle Mod (Forge 1.8.9)
+Allows you to automate legit scaffolding. Working in Public servers.
 
 ## Build (Gradle must run on a Java 8 JDK)
 1. Copy `gradlew`, `gradlew.bat` and `gradle/wrapper/gradle-wrapper.jar` from the Forge
@@ -7,7 +8,7 @@
 3. `./gradlew build`
 4. Put `build/libs/eagle-1.0.0.jar` in your `mods` folder.
 
-## Manual test checklist
+## Features
 - `/eagle` shows usage; `toggle`, `status`, `gui`, `bind G`, `bind NONE` work.
 - The toggle key works once per press and does nothing while a GUI is open.
 - GUI: sliders drag, ESC unbinds during capture, Cancel discards, Done persists after restart.
