@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "eagle",
+    "name": "Eagle",
+    "description": "Client-side edge auto-sneak with a settings screen and /eagle command.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "authorList": [],
+    "dependencies": []
+  }
+]
